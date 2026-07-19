@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+
+# Large / generated artifacts (not versioned — see README)
+dataset/
+checkpoints/
+checkpoints_v2/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+name,model,seed,loss,alpha,status,elapsed_hms
+unet_f32_s42_weighted_bce_dice_a04,unet,42,weighted_bce_dice,0.4,ok,04:32:41
+unet_f32_s123_weighted_bce_dice_a04,unet,123,weighted_bce_dice,0.4,ok,04:40:00
+unet_f32_s456_weighted_bce_dice_a04,unet,456,weighted_bce_dice,0.4,ok,03:15:07
+unet_f32_s789_weighted_bce_dice_a04,unet,789,weighted_bce_dice,0.4,ok,04:10:55
+unet_f32_s2024_weighted_bce_dice_a04,unet,2024,weighted_bce_dice,0.4,ok,03:58:00
+fcn_f32_s42_focal_dice_a05,fcn,42,focal_dice,0.5,ok,01:24:23
+fcn_f32_s123_focal_dice_a05,fcn,123,focal_dice,0.5,ok,02:54:13
+fcn_f32_s456_focal_dice_a05,fcn,456,focal_dice,0.5,ok,03:13:24
+fcn_f32_s789_focal_dice_a05,fcn,789,focal_dice,0.5,ok,03:38:08
+fcn_f32_s2024_focal_dice_a05,fcn,2024,focal_dice,0.5,ok,02:57:26

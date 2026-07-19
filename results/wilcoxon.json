@@ -1,0 +1,15 @@
+{
+  "test": "Wilcoxon signed-rank (two-sided)",
+  "model_a": "unet",
+  "model_b": "fcn",
+  "n_seeds": 5,
+  "f1_mean_unet": 0.8274715123024119,
+  "f1_std_unet": 0.02501567280735788,
+  "f1_mean_fcn": 0.8356879838012843,
+  "f1_std_fcn": 0.010649629404062666,
+  "statistic": 4.0,
+  "p_value": 0.4375,
+  "alpha": 0.05,
+  "reject_h0": false,
+  "conclusion": "Sem diferen\u00e7a significativa (p=0.4375 >= 0.05)"
+}

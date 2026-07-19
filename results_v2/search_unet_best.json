@@ -1,0 +1,15 @@
+{
+  "name": "unet_f32_s42_weighted_bce_dice_a04",
+  "model": "unet",
+  "loss": "weighted_bce_dice",
+  "alpha": 0.4,
+  "seed": 42,
+  "status": "ok",
+  "elapsed_hms": "03:09:15",
+  "best_epoch": 36,
+  "val_loss": 0.1459,
+  "val_f1": 0.8563,
+  "val_iou": 0.7487,
+  "val_precision": 0.9365,
+  "val_recall": 0.7888
+}

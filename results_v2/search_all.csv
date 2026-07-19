@@ -1,0 +1,15 @@
+name,model,loss,alpha,seed,status,elapsed_hms,best_epoch,val_loss,val_f1,val_iou,val_precision,val_recall
+unet_f32_s42_focal_dice_a03,unet,focal_dice,0.3,42,ok,04:19:53,41,0.1689,0.7813,0.6411,0.9418,0.6675
+unet_f32_s42_focal_dice_a04,unet,focal_dice,0.4,42,ok,02:36:55,27,0.1507,0.8558,0.7479,0.9175,0.8019
+unet_f32_s42_focal_dice_a05,unet,focal_dice,0.5,42,ok,01:24:57,10,0.1423,0.8243,0.7011,0.8787,0.7762
+unet_f32_s42_weighted_bce_dice_a03,unet,weighted_bce_dice,0.3,42,ok,01:30:16,12,0.2082,0.8026,0.6703,0.9216,0.7109
+unet_f32_s42_weighted_bce_dice_a04,unet,weighted_bce_dice,0.4,42,ok,03:09:15,36,0.1459,0.8563,0.7487,0.9365,0.7888
+unet_f32_s42_weighted_bce_dice_a05,unet,weighted_bce_dice,0.5,42,ok,01:47:53,16,0.1326,0.8252,0.7025,0.8619,0.7915
+unet_f32_s42_bce_dice_a03,unet,bce_dice,0.3,42,ok,03:41:30,42,0.1707,0.8513,0.741,0.9163,0.7948
+fcn_f32_s42_focal_dice_a03,fcn,focal_dice,0.3,42,ok,05:01:27,61,0.1603,0.8592,0.7531,0.9084,0.8149
+fcn_f32_s42_focal_dice_a04,fcn,focal_dice,0.4,42,ok,00:55:20,3,0.2547,0.7815,0.6414,0.8438,0.7278
+fcn_f32_s42_focal_dice_a05,fcn,focal_dice,0.5,42,ok,03:24:57,34,0.1156,0.8634,0.7596,0.8932,0.8355
+fcn_f32_s42_weighted_bce_dice_a03,fcn,weighted_bce_dice,0.3,42,ok,00:57:04,3,0.2981,0.7974,0.663,0.8508,0.7503
+fcn_f32_s42_weighted_bce_dice_a04,fcn,weighted_bce_dice,0.4,42,ok,01:57:18,16,0.1662,0.8253,0.7026,0.9146,0.7519
+fcn_f32_s42_weighted_bce_dice_a05,fcn,weighted_bce_dice,0.5,42,ok,04:54:37,58,0.1173,0.8588,0.7526,0.9461,0.7863
+fcn_f32_s42_bce_dice_a03,fcn,bce_dice,0.3,42,ok,04:54:07,55,0.1609,0.8577,0.7509,0.9329,0.7938

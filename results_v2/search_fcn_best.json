@@ -1,0 +1,15 @@
+{
+  "name": "fcn_f32_s42_focal_dice_a05",
+  "model": "fcn",
+  "loss": "focal_dice",
+  "alpha": 0.5,
+  "seed": 42,
+  "status": "ok",
+  "elapsed_hms": "03:24:57",
+  "best_epoch": 34,
+  "val_loss": 0.1156,
+  "val_f1": 0.8634,
+  "val_iou": 0.7596,
+  "val_precision": 0.8932,
+  "val_recall": 0.8355
+}

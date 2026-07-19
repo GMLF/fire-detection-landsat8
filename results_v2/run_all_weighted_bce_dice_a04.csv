@@ -1,0 +1,6 @@
+name,model,seed,loss,alpha,status,elapsed_hms
+fcn_f32_s42_weighted_bce_dice_a04,fcn,42,weighted_bce_dice,0.4,erro(3221225477),00:00:09
+fcn_f32_s123_weighted_bce_dice_a04,fcn,123,weighted_bce_dice,0.4,erro(3221225477),00:00:05
+fcn_f32_s456_weighted_bce_dice_a04,fcn,456,weighted_bce_dice,0.4,erro(3221225477),00:00:05
+fcn_f32_s789_weighted_bce_dice_a04,fcn,789,weighted_bce_dice,0.4,erro(3221225477),00:00:05
+fcn_f32_s2024_weighted_bce_dice_a04,fcn,2024,weighted_bce_dice,0.4,erro(3221225477),00:00:05

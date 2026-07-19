@@ -1,0 +1,11 @@
+run,status,tempo_hms
+unet_f32_s123,ok,03:03:57
+unet_f32_s456,ok,02:08:32
+unet_f32_s789,ok,02:04:10
+unet_f32_s2024,ok,04:55:29
+fcn_f32_s42,ok,04:56:44
+fcn_f32_s123,ok,02:51:21
+fcn_f32_s456,ok,02:13:50
+fcn_f32_s789,ok,01:53:29
+fcn_f32_s2024,ok,04:35:55
+evaluate.py,ok,00:08:32
